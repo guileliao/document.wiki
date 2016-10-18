@@ -1,1 +1,1 @@
-![CentOS](image/centos-logo-light-vertical.svg)
+![CentOS](image/centos-logo-light-vertical.png)

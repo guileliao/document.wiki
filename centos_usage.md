@@ -1,1 +1,1 @@
-test
+![CentOS](image/centos-logo-light-vertical.svg)

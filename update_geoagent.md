@@ -8,8 +8,7 @@
 [root@localhost ]#rm /opt/geoagent -fr
 ```
 * 更新程序
-将新的程序包解压到系统路径"/opt"下。  
-启动geoagent
+将新的程序包解压到系统路径"/opt"下，然后启动geoagent。
 ```bash
 [root@localhost ]#/opt/geoagent/bin/geoagent
 ```

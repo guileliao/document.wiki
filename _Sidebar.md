@@ -6,6 +6,11 @@
 * [[监控子系统|zabbix]]
 * [[高速缓存子系统|memcached]]
 
+## [[CentOS|centos_usage]]<br>
+
+* [[6|centos6]]
+* [[7|centos7]]
+
 ## [[常见问题与解决方案|how_to_geostack]]<br>
 
 ## [[常用资源|resource_link]]<br>

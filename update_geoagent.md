@@ -4,12 +4,10 @@
 ```bash
 [root@localhost ~]# kill -9 $(ps aux|grep "geoagent"|grep -v "grep"|awk '{print $2}')
 ```
-
 2. 删除原有的geoagent程序
 ```bash
 [root@localhost ~]# rm /opt/geoagent -fr
 ```
-
 3. 更新程序
 将新的程序包解压到系统路径"/opt"下，然后启动geoagent。
 ```bash

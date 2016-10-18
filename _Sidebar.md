@@ -1,12 +1,6 @@
 ## [[GeoStack|geostack]]<br>
     
-* [[门户子系统|geostack_portal]]
-* [[综合运维子系统|operationcenter]]
-* [[消息子系统|activemq]]
-* [[监控子系统|zabbix]]
-* [[高速缓存子系统|memcached]]
-* [[GeoAgent子系统|geoagent]]
-* [[负载均衡子系统|lb]]
+
 
 ## [[CentOS|centos_usage]]<br>
 

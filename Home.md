@@ -1,5 +1,5 @@
 **欢迎使用我的个人项目维基系统。这里将记录工程项目以及研发项目中遇到的各种问题及解决方法。**
-* [[GeoStack|geostack/index]]
+* [[GeoStack|geostack]]
   * [[门户子系统|geostack_portal]]
   * [[综合运维子系统|operationcenter]]
   * [[消息子系统|activemq]]

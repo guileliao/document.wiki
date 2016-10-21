@@ -1,6 +1,13 @@
 ### CentOS
-* [[CentOS-6.8-x86_64-bin-DVD1.iso|http://mirrors.aliyun.com/centos/6.8/isos/x86_64/CentOS-6.8-x86_64-bin-DVD1.iso]]
-* [[CentOS-7-x86_64-DVD-1511.iso|http://mirrors.aliyun.com/centos/7.2.1511/isos/x86_64/CentOS-7-x86_64-DVD-1511.iso]]
+* ISO
+ * [[CentOS-6.8-x86_64-bin-DVD1.iso|http://mirrors.aliyun.com/centos/6.8/isos/x86_64/CentOS-6.8-x86_64-bin-DVD1.iso]]
+ * [[CentOS-7-x86_64-DVD-1511.iso|http://mirrors.aliyun.com/centos/7.2.1511/isos/x86_64/CentOS-7-x86_64-DVD-1511.iso]]
+* Template for VM
+ * [[CentOS 6 x86_64|]]
+ * [[CentOS 7 x86_64|]]
+* Image for LXC
+ * [[CentOS 6 x86_64|]]
+ * [[CentOS 7 x86_64|]]
 
 ____
 
@@ -13,10 +20,10 @@ ____
 ____
 
 ### Oracle
-* JDK
- * [[1.6 for CentOS x86_64|]]
- * [[1.7 for CentOS x86_64|]]
- * [[1.8 for CentOS x86_64|]]
+* JDK (`此处只提供甲骨文原版JDK，不包含公司自有jar包，请实施人员注意`)
+ * 1.6 for CentOS x86_64 ([[rpm|]] , [[tar.gz|]])
+ * 1.7 for CentOS x86_64 ([[rpm|]] , [[tar.gz|]])
+ * 1.8 for CentOS x86_64 ([[rpm|]] , [[tar.gz|]])
 * MySQL
  * [[MySQL for CentOS 6 x86_64|http://repo.mysql.com/mysql-community-release-el6-7.noarch.rpm]]
  * [[MySQL for CentOS 7 x86_64|http://repo.mysql.com/mysql-community-release-el7-7.noarch.rpm]]

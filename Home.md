@@ -7,6 +7,6 @@
   * [[高速缓存子系统|memcached]]
   * [[GeoAgent子系统|geoagent]]
   * [[负载均衡子系统|lb]]
-* [[CentOS|centos_usage]]<br>
+* [[系统相关问题|centos_usage]]<br>
 * [[常见问题与解决方案|how_to_geostack]]<br>
 * [[常用资源|resource_link]]<br>

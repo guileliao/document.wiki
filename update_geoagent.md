@@ -1,5 +1,5 @@
 # 更新GeoAgent
-**geoagent在更新过程中一定要首先结束原有geoagent的进程，否则会导致更新失败。**
+**geoagent在更新过程中一定要首先结束原有geoagent的进程，否则会导致更新失败。**<br>
 
 * 查询并结束原有geoagent进程<br>
 <br>

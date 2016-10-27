@@ -9,10 +9,10 @@
  * [[CentOS 6 x86_64|]]
  * [[CentOS 7 x86_64|]]
 * 开源镜像
- * [阿里云](http://mirrors.aliyun.com/centos)
- * [中国科技大学](http://mirrors.ustc.edu.cn/centos)
- * [网易](http://mirrors.163.com/centos)
- * [搜狐](http://mirrors.sohu.com/centos)
+ * [[阿里云|http://mirrors.aliyun.com/centos]]
+ * [[中国科技大学|http://mirrors.ustc.edu.cn/centos]]
+ * [[网易|http://mirrors.163.com/centos]]
+ * [[搜狐|http://mirrors.sohu.com/centos]]
 
 ____
 

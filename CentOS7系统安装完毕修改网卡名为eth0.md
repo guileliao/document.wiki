@@ -31,3 +31,30 @@
 [root@localhost ~]# reboot
 ```
 **注意：这一步不能省略**
+
+* **自动化修改脚本**<br>
+如果你比较懒，可以把下面的代码复制到一个脚本文件中执行，这样无需认为干预就可以自行修改。
+```bash
+#!/bin/env bash
+#
+function RENMAE_NIC()
+{
+	local _NICNAME=$(ip addr | grep "^2"|awk -F ": " '{print $2}')
+	if [[ ${_NICNAME} != "eth0" ]];then
+		echo -e "\e[31m The nic name is [\e[31;1m${_NICNAME}\e[0m].\n Press 'Enter' key rename nic name to 'eth0'.\e[0m"
+		read -t 5
+		sed -i s/"^NAME=.*$"/"NAME=eth0"/g /etc/sysconfig/network-scripts/ifcfg-${_NICNAME}
+		sed -i s/"^DEVICE=.*$"/"DEVICE=eth0"/g /etc/sysconfig/network-scripts/ifcfg-${_NICNAME}
+		mv /etc/sysconfig/network-scripts/ifcfg-${_NICNAME} /etc/sysconfig/network-scripts/ifcfg-eth0
+		sed -i s/'rhgb quiet"$'/'net.ifnames=0 biosdevname=0 rhgb quiet"'/g /etc/default/grub
+		grub2-mkconfig -o /boot/grub2/grub.cfg
+		echo -e "\e[32m The nic name has renamed.\n Press 'Enter' key reboot.\e[0m"
+		read -t 5
+		reboot
+	fi
+	unset local _NICNAME
+#function end
+}
+RENMAE_NIC
+#file end
+```

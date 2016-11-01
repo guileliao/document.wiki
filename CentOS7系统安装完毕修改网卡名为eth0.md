@@ -26,11 +26,11 @@
 [root@localhost ~]# grub2-mkconfig -o /boot/grub2/grub.cfg
 ```
 
-* 第六步：重启操作系统
+* 第六步：重启操作系统<br>
+**注意：这一步不能省略**
 ```bash
 [root@localhost ~]# reboot
 ```
-**注意：这一步不能省略**
 
 * **自动化修改脚本**<br>
 如果你比较懒，可以把下面的代码复制到一个脚本文件中执行，这样无需认为干预就可以自行修改。

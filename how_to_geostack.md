@@ -3,4 +3,4 @@
 * [[GeoStack各子系统间的数据流转方式]]
 * Tomcat
  * [[清理Tomcat6缓存造成程序无法启动]]
- * [[Tomcat6启动时报监听错误的解决办法]]
+ * [[Tomcat6启动时报"Error listenerStart"解决办法]]
